@@ -68,9 +68,13 @@ I enjoy working across the stack, from designing interfaces to developing backen
 <tr>
 <td width="50%">
 
-### 🍎 Fruit Shop
+### 🚗 Casa do Fiat
 
-E-commerce application built with **Next.js**, focused on reusable components, responsive design and a modern shopping experience.
+Real-world website for a company specialized in Fiat, Jeep and RAM parts.
+
+The project focuses on presenting products, inventory, services and company information while providing a direct path to customer inquiries and quotations.
+
+**[Visit website →](https://casadofiat.com.br/)**
 
 </td>
 
@@ -78,25 +82,9 @@ E-commerce application built with **Next.js**, focused on reusable components, r
 
 ### 📝 Notion React
 
-Notion-inspired application focused on component architecture, interactive interfaces and frontend development.
+Notion-inspired application focused on frontend architecture, reusable components and interactive interfaces.
 
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 🌐 Portfolio
-
-Personal portfolio showcasing my projects, experience and development skills.
-
-</td>
-
-<td width="50%">
-
-### ⚙️ Automation & Integrations
-
-Projects involving APIs, chatbots, CRM integrations and automated workflows.
+**[View repository →](https://github.com/Teuuzim/notion-react)**
 
 </td>
 </tr>
@@ -104,7 +92,7 @@ Projects involving APIs, chatbots, CRM integrations and automated workflows.
 
 ---
 
-## GitHub
+## GitHub Streaks
 
 <p align="center">
   <img
