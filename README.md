@@ -62,36 +62,6 @@ I enjoy working across the stack, from designing interfaces to developing backen
 
 ---
 
-## Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### 🚗 Casa do Fiat
-
-Real-world website for a company specialized in Fiat, Jeep and RAM parts.
-
-The project focuses on presenting products, inventory, services and company information while providing a direct path to customer inquiries and quotations.
-
-**[Visit website →](https://casadofiat.com.br/)**
-
-</td>
-
-<td width="50%">
-
-### 📝 Notion React
-
-Notion-inspired application focused on frontend architecture, reusable components and interactive interfaces.
-
-**[View repository →](https://github.com/Teuuzim/notion-react)**
-
-</td>
-</tr>
-</table>
-
----
-
 ## GitHub Streaks
 
 <p align="center">
