@@ -45,19 +45,19 @@ I enjoy working across the stack, from designing interfaces to developing backen
 ### Frontend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind" alt="Frontend: React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS" />
 </p>
 
 ### Backend & Database
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,php,java,python,mysql" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php,java,python,mysql" alt="Backend and databases: Node.js, Express, PHP, Java, Python, MySQL" />
 </p>
 
 ### Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,figma,linux" />
+  <img src="https://skillicons.dev/icons?i=git,github,figma,linux" alt="Tools: Git, GitHub, Figma, Linux" />
 </p>
 
 ---
